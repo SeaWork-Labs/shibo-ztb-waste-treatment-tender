@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5C7C93"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8FB0C6"/>
+
+  <!-- ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- white incineration plant -->
+  <rect x="240" y="600" width="260" height="180" fill="#FFFFFF"/>
+  <polygon points="240,600 370,536 500,600" fill="#FFFFFF"/>
+  <rect x="520" y="452" width="56" height="148" fill="#FFFFFF"/>
+  <rect x="534" y="452" width="28" height="14" fill="#1C2836"/>
+  <path d="M 508 425 A 40 27 0 0 1 588 425" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 532 370 A 36 26 0 0 1 604 370" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- golden recycling triangle -->
+  <path d="M 719.8 404.4 A 142 142 0 0 1 835.1 588.9" fill="none" stroke="#F2C14E" stroke-width="34" stroke-linecap="round"/>
+  <polygon points="819.0,638.3 824.1,558.0 862.1,570.3" fill="#F2C14E"/>
+  <path d="M 805.5 640.0 A 142 142 0 0 1 588.1 632.4" fill="none" stroke="#F2C14E" stroke-width="34" stroke-linecap="round"/>
+  <polygon points="556.1,591.4 619.9,640.6 588.3,665.2" fill="#F2C14E"/>
+  <path d="M 562.2 579.4 A 142 142 0 0 1 690.1 403.3" fill="none" stroke="#F2C14E" stroke-width="34" stroke-linecap="round"/>
+  <polygon points="742.0,399.7 665.6,425.1 662.8,385.2" fill="#F2C14E"/>
+</svg>
